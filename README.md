@@ -1,8 +1,8 @@
-# FlasHelper (V102)
+# FlasHelper (V102a)
 
 * **Official Organization:** https://github.com/flashelper-official/FlasHelper/
 
-* **Release Archive:** `FlasHelperV102.zip`
+* **Release Archive:** `FlasHelperV102a.zip`
 
 \[KO\] 단순 반복 작업의 효율을 높이기 위한 범용 Windows 업무 자동화 유틸리티입니다.
 
@@ -12,9 +12,9 @@
 
 * **VirusTotal Scan Result:** `Clean (0 detections)` (No security vendors flagged this file as malicious)
 
-* **SHA-256 (`FlasHelperV102.zip`):** `a78e86654c7517786353dfd813ddf8a647a3ed0d431b9bf95136847801f547cd`
+* **SHA-256 (`FlasHelperV102a.zip`):** `71ee741474c7553ff2f404246f44035e294bf05e57d11d6f80e5733d6c894ea6`
 
-* **VirusTotal Report:** https://www.virustotal.com/gui/file/a78e86654c7517786353dfd813ddf8a647a3ed0d431b9bf95136847801f547cd
+* **VirusTotal Report:** https://www.virustotal.com/gui/file/71ee741474c7553ff2f404246f44035e294bf05e57d11d6f80e5733d6c894ea6
 
 * 본 소프트웨어는 전역 단축키 및 입력 자동화 기능을 포함하고 있으나, 모든 주요 백신 엔진에서 안전성을 검증받았습니다.
 
@@ -50,7 +50,7 @@
 
 **\[KO\]**
 
-1. `https://github.com/flashelper-official` 저장소의 Releases에서 다운로드한 압축 파일(`.zip`)의 압축을 원하는 폴더에 모두 해제합니다.
+1. `https://github.com/flashelper-official/FlasHelper/` 저장소의 Releases에서 다운로드한 압축 파일(`.zip`)의 압축을 원하는 폴더에 모두 해제합니다.
    (중요: 실행 파일인 `FlasHelper.exe`만 단독으로 빼내지 마시고, 동봉된 `.dll`, `.json` 파일 및 실행 중 생성되는 `Config` 폴더가 같은 경로에 유지되어야 합니다.)
 
 2. `FlasHelper.exe`를 더블클릭하여 실행합니다.
@@ -59,7 +59,7 @@
 
 **\[EN\]**
 
-1. Extract the `.zip` archive downloaded from the Releases page under `https://github.com/flashelper-official` into a folder of your choice.
+1. Extract the `.zip` archive downloaded from the Releases page under `https://github.com/flashelper-official/FlasHelper/` into a folder of your choice.
    (Important: Do not move `FlasHelper.exe` alone; keep all bundled `.dll` and `.json` files alongside the `Config` folder in the same directory.)
 
 2. Double-click **`FlasHelper.exe`** to launch.
