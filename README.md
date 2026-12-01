@@ -1,8 +1,8 @@
-# FlasHelper (V102a)
+# FlasHelper (V102b)
 
 * **Official Organization:** https://github.com/flashelper-official/FlasHelper/
 
-* **Release Archive:** `FlasHelperV102a.zip`
+* **Release Archive:** `FlasHelperV102b.zip`
 
 \[KO\] 단순 반복 작업의 효율을 높이기 위한 범용 Windows 업무 자동화 유틸리티입니다.
 
@@ -12,9 +12,9 @@
 
 * **VirusTotal Scan Result:** `Clean (0 detections)` (No security vendors flagged this file as malicious)
 
-* **SHA-256 (`FlasHelperV102a.zip`):** `71ee741474c7553ff2f404246f44035e294bf05e57d11d6f80e5733d6c894ea6`
+* **SHA-256 (`FlasHelperV102b.zip`):** `d2ea43b5505adda0bb608bb2e71a15a0c21f19a671d68b56ad852825e98e5a4a`
 
-* **VirusTotal Report:** https://www.virustotal.com/gui/file/71ee741474c7553ff2f404246f44035e294bf05e57d11d6f80e5733d6c894ea6
+* **VirusTotal Report:** https://www.virustotal.com/gui/file/d2ea43b5505adda0bb608bb2e71a15a0c21f19a671d68b56ad852825e98e5a4a
 
 * 본 소프트웨어는 전역 단축키 및 입력 자동화 기능을 포함하고 있으나, 모든 주요 백신 엔진에서 안전성을 검증받았습니다.
 
@@ -135,9 +135,3 @@ Copyright (c) 2026 FlasHelper. All rights reserved.
 Copyright (c) 2026 FlasHelper. All rights reserved.
 
 Copyright belongs to the developer. Free use is permitted, but unauthorized modification, reverse engineering (decompilation), and redistribution (including altering support links) without permission are strictly prohibited.
-
-**\[Third-Party Libraries\]**
-
-* Gma.System.MouseKeyHook (MIT License)
-
-* NHotkey (Apache License 2.0)
