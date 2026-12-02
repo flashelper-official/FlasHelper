@@ -12,9 +12,9 @@
 
 * **VirusTotal Scan Result:** `Clean (0 detections)` (No security vendors flagged this file as malicious)
 
-* **SHA-256 (`FlasHelperV102b.zip`):** `d2ea43b5505adda0bb608bb2e71a15a0c21f19a671d68b56ad852825e98e5a4a`
+* **SHA-256 (`FlasHelperV102b.zip`):** `f33f162a7aec403f4094f8b51667da085f22b7f71b996f973020c4c4946af330`
 
-* **VirusTotal Report:** https://www.virustotal.com/gui/file/d2ea43b5505adda0bb608bb2e71a15a0c21f19a671d68b56ad852825e98e5a4a
+* **VirusTotal Report:** https://www.virustotal.com/gui/file/f33f162a7aec403f4094f8b51667da085f22b7f71b996f973020c4c4946af330
 
 * 본 소프트웨어는 전역 단축키 및 입력 자동화 기능을 포함하고 있으나, 모든 주요 백신 엔진에서 안전성을 검증받았습니다.
 
@@ -135,3 +135,9 @@ Copyright (c) 2026 FlasHelper. All rights reserved.
 Copyright (c) 2026 FlasHelper. All rights reserved.
 
 Copyright belongs to the developer. Free use is permitted, but unauthorized modification, reverse engineering (decompilation), and redistribution (including altering support links) without permission are strictly prohibited.
+
+**\[Third-Party Libraries\]**
+
+* Gma.System.MouseKeyHook (MIT License)
+
+* NHotkey (Apache License 2.0)
