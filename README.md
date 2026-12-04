@@ -1,8 +1,8 @@
-# FlasHelper (V102b)
+# FlasHelper (V102c)
 
 * **Official Organization:** https://github.com/flashelper-official/FlasHelper/
 
-* **Release Archive:** `FlasHelperV102b.zip`
+* **Release Archive:** `FlasHelperV102c.zip`
 
 \[KO\] 단순 반복 작업의 효율을 높이기 위한 범용 Windows 업무 자동화 유틸리티입니다.
 
@@ -12,9 +12,9 @@
 
 * **VirusTotal Scan Result:** `Clean (0 detections)` (No security vendors flagged this file as malicious)
 
-* **SHA-256 (`FlasHelperV102b.zip`):** `f33f162a7aec403f4094f8b51667da085f22b7f71b996f973020c4c4946af330`
+* **SHA-256 (`FlasHelperV102c.zip`):** `273fe6c97deaab79b23997c6435d304201fccba82fb8ce0b9ac102cbed302983`
 
-* **VirusTotal Report:** https://www.virustotal.com/gui/file/f33f162a7aec403f4094f8b51667da085f22b7f71b996f973020c4c4946af330
+* **VirusTotal Report:** https://www.virustotal.com/gui/file/273fe6c97deaab79b23997c6435d304201fccba82fb8ce0b9ac102cbed302983
 
 * 본 소프트웨어는 전역 단축키 및 입력 자동화 기능을 포함하고 있으나, 모든 주요 백신 엔진에서 안전성을 검증받았습니다.
 
