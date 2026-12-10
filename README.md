@@ -1,8 +1,8 @@
-# FlasHelper (V102d)
+# FlasHelper (V102e)
 
 * **Official Organization:** https://github.com/flashelper-official/FlasHelper/
 
-* **Release Archive:** `FlasHelperV102d.zip`
+* **Release Archive:** `FlasHelperV102e.zip`
 
 \[KO\] 단순 반복 작업의 효율을 높이기 위한 범용 Windows 업무 자동화 유틸리티입니다.
 
@@ -12,9 +12,9 @@
 
 * **VirusTotal Scan Result:** `Clean (0 detections)` (No security vendors flagged this file as malicious)
 
-* **SHA-256 (`FlasHelperV102d.zip`):** `06c8f3ddeaf85ca4dd0a98d23bc14fded6e5a001e8ebfa2358a709aeb625acea`
+* **SHA-256 (`FlasHelperV102e.zip`):** `361d31088f591578ca0506277c24d2a3d3e3f9d69f28ceb0d5386af92b3e55ad`
 
-* **VirusTotal Report:** https://www.virustotal.com/gui/file/06c8f3ddeaf85ca4dd0a98d23bc14fded6e5a001e8ebfa2358a709aeb625acea
+* **VirusTotal Report:** https://www.virustotal.com/gui/file/361d31088f591578ca0506277c24d2a3d3e3f9d69f28ceb0d5386af92b3e55ad
 
 * 본 소프트웨어는 전역 단축키 및 입력 자동화 기능을 포함하고 있으나, 모든 주요 백신 엔진에서 안전성을 검증받았습니다.
 
@@ -80,7 +80,7 @@
 
 * 편의 기능 및 안전 장치: 비상 정지 단축키(기본값 F7), 화면 모서리 오류 방지 기능, 미니 모드(Ctrl + 2), 클릭 투명 모드(Ctrl + 3), 12가지 테마 지원
 
-* 다국어 지원(12개 언어): 한국어, 영어, 일본어, 중국어 간체, 인도네시아어, 프랑스어, 중국어 번체, 독일어, 스페인어, 포르투갈어(브라질), 러시아어, 베트남어
+* 다국어 지원(15개 언어): 한국어, 영어, 일본어, 중국어 간체, 인도네시아어, 프랑스어, 중국어 번체, 독일어, 스페인어, 포르투갈어(브라질), 러시아어, 베트남어, 튀르키예어, 폴란드어, 이탈리아어
 
 **\[EN\]**
 
@@ -94,7 +94,7 @@
 
 * Convenience & Safety Features: Emergency Stop hotkey (default F7), screen-corner fail-safe, Mini Mode (Ctrl + 2), Click-Through Mode (Ctrl + 3), and 12 themes
 
-* Multi-Language Support (12 Languages): Korean, English, Japanese, Simplified Chinese, Indonesian, French, Traditional Chinese, German, Spanish, Portuguese (Brazil), Russian, and Vietnamese
+* Multi-Language Support (15 Languages): Korean, English, Japanese, Simplified Chinese, Indonesian, French, Traditional Chinese, German, Spanish, Portuguese (Brazil), Russian, Vietnamese, Turkish, Polish, and Italian
 
 ### 🖼️ 화면 예시 / Screenshots
 
@@ -135,9 +135,3 @@ Copyright (c) 2026 FlasHelper. All rights reserved.
 Copyright (c) 2026 FlasHelper. All rights reserved.
 
 Copyright belongs to the developer. Free use is permitted, but unauthorized modification, reverse engineering (decompilation), and redistribution (including altering support links) without permission are strictly prohibited.
-
-**\[Third-Party Libraries\]**
-
-* Gma.System.MouseKeyHook (MIT License)
-
-* NHotkey (Apache License 2.0)
