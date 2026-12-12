@@ -1,9 +1,10 @@
-# FlasHelper (V102f)
+## FlasHelper v1.0.2f (1.0.2.6)
 
-[한국어 README](https://github.com/flashelper-official/FlasHelper/blob/main/README.ko.md)
+[한국어 RELEASE_NOTES](https://github.com/flashelper-official/FlasHelper/blob/main/RELEASE_NOTES.ko.md) · [🌐 Other Languages (Google Translate)](https://translate.google.com/translate?sl=en&tl=auto&u=https://github.com/flashelper-official/FlasHelper/blob/main/RELEASE_NOTES.md)
 
-- **Official Organization:** https://github.com/flashelper-official/FlasHelper/
-- **Release Archive:** [FlasHelperV102f.zip](https://github.com/flashelper-official/FlasHelper/releases/download/v1.0.2f/FlasHelperV102f.zip) · [x86 Legacy](https://github.com/flashelper-official/FlasHelper/releases/download/v1.0.2f/FlasHelperV102f_x86.zip)
+- **Release Page:** https://github.com/flashelper-official/FlasHelper/releases/tag/v1.0.2f
+- **Download (x64 Default):** [FlasHelperV102f.zip](https://github.com/flashelper-official/FlasHelper/releases/download/v1.0.2f/FlasHelperV102f.zip)
+- **Download (x86 Legacy):** [FlasHelperV102f_x86.zip](https://github.com/flashelper-official/FlasHelper/releases/download/v1.0.2f/FlasHelperV102f_x86.zip)
 
 ### 🔄 What's New
 
