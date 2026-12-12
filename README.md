@@ -1,6 +1,6 @@
 # FlasHelper (V102f)
 
-[한국어 README](https://github.com/flashelper-official/FlasHelper/blob/main/README.ko.md) 
+[한국어 README](https://github.com/flashelper-official/FlasHelper/blob/main/README.ko.md)
 
 - **Official Organization:** https://github.com/flashelper-official/FlasHelper/
 - **Release Archive:** [FlasHelperV102f.zip](https://github.com/flashelper-official/FlasHelper/releases/download/v1.0.2f/FlasHelperV102f.zip) · [x86 Legacy](https://github.com/flashelper-official/FlasHelper/releases/download/v1.0.2f/FlasHelperV102f_x86.zip)
@@ -10,8 +10,8 @@ A general-purpose Windows automation utility designed to improve productivity fo
 ## 🛡️ Security & VirusTotal Verification
 
 - **VirusTotal Scan Result:** `Clean (0 detections)` (No security vendors flagged this file as malicious)
-- **SHA-256 (`FlasHelperV102f.zip`):** `bde8ab206376e92934bc36f3184afb448257af9b7118d37050457079cb5b19c0`
-- **VirusTotal Report:** https://www.virustotal.com/gui/file/bde8ab206376e92934bc36f3184afb448257af9b7118d37050457079cb5b19c0
+- **SHA-256 (`FlasHelperV102f.zip`):** `eff82318e64023d435c691d4520a23b8a569d6bdbe9be11ba67515b62e5694aa`
+- **VirusTotal Report:** https://www.virustotal.com/gui/file/eff82318e64023d435c691d4520a23b8a569d6bdbe9be11ba67515b62e5694aa
 - This software includes global hotkey and input automation features, but its safety has been verified by all major antivirus engines.
 
 ## 📋 System Requirements
