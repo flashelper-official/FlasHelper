@@ -3,7 +3,7 @@
 [English README](https://github.com/flashelper-official/FlasHelper/blob/main/README.md)
 
 - **Official Organization:** https://github.com/flashelper-official/FlasHelper/
-- **Release Archive:** `FlasHelperV102f.zip`
+- **Release Archive:** [FlasHelperV102f.zip](https://github.com/flashelper-official/FlasHelper/releases/download/v1.0.2f/FlasHelperV102f.zip) · [x86 보조](https://github.com/flashelper-official/FlasHelper/releases/download/v1.0.2f/FlasHelperV102f_x86.zip)
 
 단순 반복 작업의 효율을 높이기 위한 범용 Windows 업무 자동화 유틸리티입니다.
 
