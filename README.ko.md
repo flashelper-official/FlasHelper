@@ -10,8 +10,8 @@
 ## 🛡️ 보안 검증 (VirusTotal)
 
 - **VirusTotal Scan Result:** `Clean (0 detections)` (No security vendors flagged this file as malicious)
-- **SHA-256 (`FlasHelperV102f.zip`):** `bde8ab206376e92934bc36f3184afb448257af9b7118d37050457079cb5b19c0`
-- **VirusTotal Report:** https://www.virustotal.com/gui/file/bde8ab206376e92934bc36f3184afb448257af9b7118d37050457079cb5b19c0
+- **SHA-256 (`FlasHelperV102f.zip`):** `eff82318e64023d435c691d4520a23b8a569d6bdbe9be11ba67515b62e5694aa`
+- **VirusTotal Report:** https://www.virustotal.com/gui/file/eff82318e64023d435c691d4520a23b8a569d6bdbe9be11ba67515b62e5694aa
 - 본 소프트웨어는 전역 단축키 및 입력 자동화 기능을 포함하고 있으나, 모든 주요 백신 엔진에서 안전성을 검증받았습니다.
 
 ## 📋 필수 실행 환경
