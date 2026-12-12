@@ -2,6 +2,10 @@
 
 [English RELEASE_NOTES](https://github.com/flashelper-official/FlasHelper/blob/main/RELEASE_NOTES.md)
 
+- **릴리즈 페이지:** https://github.com/flashelper-official/FlasHelper/releases/tag/v1.0.2f
+- **다운로드 (x64 기본):** [FlasHelperV102f.zip](https://github.com/flashelper-official/FlasHelper/releases/download/v1.0.2f/FlasHelperV102f.zip)
+- **다운로드 (x86 보조):** [FlasHelperV102f_x86.zip](https://github.com/flashelper-official/FlasHelper/releases/download/v1.0.2f/FlasHelperV102f_x86.zip)
+
 이번 `v1.0.2f` 업데이트에서는 **스톱워치 OSD**, **매크로 편집 찾기 및 바꾸기(일괄 바꾸기)**, **검색 가능한 상세 도움말 창**을 추가하고, **동시 실행 안정성·보안 및 다국어(`pt-BR` 등) 지원**을 개선했습니다.
 
 ### 🔄 주요 변경 사항 (What's New)
