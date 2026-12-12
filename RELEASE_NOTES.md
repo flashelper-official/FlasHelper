@@ -1,8 +1,9 @@
-## FlasHelper v1.0.2f (1.0.2.6)
+# FlasHelper (V102f)
 
-[한국어 RELEASE_NOTES](https://github.com/flashelper-official/FlasHelper/blob/main/RELEASE_NOTES.ko.md)
+[한국어 README](https://github.com/flashelper-official/FlasHelper/blob/main/README.ko.md)
 
-`v1.0.2f` adds a **Stopwatch OSD**, **Find & Replace / Replace All in the Macro Editor**, and a **searchable Help Guide**, along with **execution stability, safety, and 15-language localization improvements**.
+- **Official Organization:** https://github.com/flashelper-official/FlasHelper/
+- **Release Archive:** [FlasHelperV102f.zip](https://github.com/flashelper-official/FlasHelper/releases/download/v1.0.2f/FlasHelperV102f.zip) · [x86 Legacy](https://github.com/flashelper-official/FlasHelper/releases/download/v1.0.2f/FlasHelperV102f_x86.zip)
 
 ### 🔄 What's New
 
