@@ -1,17 +1,17 @@
-# FlasHelper (V102f)
+# FlasHelper (V103)
 
 [한국어 README](https://github.com/flashelper-official/FlasHelper/blob/main/README.ko.md)
 
 - **Official Organization:** https://github.com/flashelper-official/FlasHelper/
-- **Release Archive:** [FlasHelperV102f.zip](https://github.com/flashelper-official/FlasHelper/releases/download/v1.0.2f/FlasHelperV102f.zip) · [x86 Legacy](https://github.com/flashelper-official/FlasHelper/releases/download/v1.0.2f/FlasHelperV102f_x86.zip)
+- **Release Archive:** [FlasHelperV103.zip](https://github.com/flashelper-official/FlasHelper/releases/download/v1.0.3/FlasHelperV103.zip) · [x86 Legacy](https://github.com/flashelper-official/FlasHelper/releases/download/v1.0.3/FlasHelperV103_x86.zip)
 
 A general-purpose Windows automation utility designed to improve productivity for repetitive tasks.
 
 ## 🛡️ Security & VirusTotal Verification
 
 - **VirusTotal Scan Result:** `Clean (0 detections)` (No security vendors flagged this file as malicious)
-- **SHA-256 (`FlasHelperV102f.zip`):** `eff82318e64023d435c691d4520a23b8a569d6bdbe9be11ba67515b62e5694aa`
-- **VirusTotal Report:** https://www.virustotal.com/gui/file/eff82318e64023d435c691d4520a23b8a569d6bdbe9be11ba67515b62e5694aa
+- **SHA-256 (`FlasHelperV103.zip`):** `03d68a64d3fd5b597a3fc10c7307636b96ee7db7d8368437f7b3928643ef6dd2`
+- **VirusTotal Report:** https://www.virustotal.com/gui/file/03d68a64d3fd5b597a3fc10c7307636b96ee7db7d8368437f7b3928643ef6dd2
 - This software includes global hotkey and input automation features, but its safety has been verified by all major antivirus engines.
 
 ## 📋 System Requirements
@@ -20,6 +20,7 @@ A general-purpose Windows automation utility designed to improve productivity fo
 - **Required Runtime:** **.NET Desktop Runtime 10.0 (LTS)** or higher (**x64** version required)
   - Distributed as a native 64-bit (**x64**) build; please ensure the **x64** version of .NET Desktop Runtime is installed.
   - If any x64 Desktop Runtime (`.NET 10.0 / 11.0`) is already installed on your PC, the application will launch directly without additional installation.
+  - If not installed, launching the app automatically prompts you to download the **.NET Desktop Runtime (x64)**.
 - 👉 Download: https://dotnet.microsoft.com/en-us/download/dotnet/10.0
 
 ## 🚀 Installation & Usage
@@ -36,6 +37,9 @@ A general-purpose Windows automation utility designed to improve productivity fo
 - **Screen Recognition & Search**: Image/color search (auto-tracking center coordinates with mouse move/click integration), RGB color match/mismatch detection, and screen region image similarity matching
 - **Web & App Launch/Close Integration**: `OPEN_URL`/`CLOSE_URL` (supporting browser-isolated app windows) and executable, document, and PowerShell (`.ps1`) launch/close (`OPEN_FILE`/`CLOSE_FILE`)
 - **Convenience & Safety Features**: Emergency Stop hotkey (default F7), screen-corner fail-safe (4-corner option), Mini Mode (Ctrl + 2), Click-Through Mode (Ctrl + 3), Stopwatch OSD (with optional Click-Through evasion), searchable built-in Help Guide (`?`), and 12 themes
+- **Flexible Screen Layout Arrangement**: 8 layout presets and a custom layout editor (36 combinations), per-panel show/hide toggles, and unified window size, position, and layout save/restore
+- **System Tray & External `.json` Integration**: Quick tray controls and balloon notifications, double-clicking `.json` files in File Explorer to launch, per-folder isolation, and multi-window (duplicate instance) control
+- **Real-Time Status Tracking & Process Name Sync**: Real-time monitoring via Execution/Input status windows and Task Manager process name synchronization with custom program titles
 - **Multi-Language Support (15 Languages)**: Korean, English, Japanese, Simplified Chinese, Indonesian, French, Traditional Chinese, German, Spanish, Portuguese (Brazil), Russian, Vietnamese, Turkish, Polish, and Italian
 
 ### 🖼️ Screenshots
@@ -50,7 +54,8 @@ A general-purpose Windows automation utility designed to improve productivity fo
 
 - **Language & Advanced Settings** (Language selection, safety guards & update check)
 
-<img width="547" height="702" alt="Flashelper" src="https://github.com/user-attachments/assets/ea85207a-dcf5-4827-bcb2-27573524c582" />
+<img width="542" height="699" alt="FlasHelper" src="https://github.com/user-attachments/assets/2c5f57d9-0027-4455-bf98-7d3727b245a0" />
+
 
 ## ⚠️ Notice & Disclaimer
 
