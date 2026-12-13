@@ -1,17 +1,17 @@
-# FlasHelper (V102f)
+# FlasHelper (V103)
 
 [English README](https://github.com/flashelper-official/FlasHelper/blob/main/README.md)
 
 - **Official Organization:** https://github.com/flashelper-official/FlasHelper/
-- **Release Archive:** [FlasHelperV102f.zip](https://github.com/flashelper-official/FlasHelper/releases/download/v1.0.2f/FlasHelperV102f.zip) · [x86 보조](https://github.com/flashelper-official/FlasHelper/releases/download/v1.0.2f/FlasHelperV102f_x86.zip)
+- **Release Archive:** [FlasHelperV103.zip](https://github.com/flashelper-official/FlasHelper/releases/download/v1.0.3/FlasHelperV103.zip) · [x86 보조](https://github.com/flashelper-official/FlasHelper/releases/download/v1.0.3/FlasHelperV103_x86.zip)
 
 단순 반복 작업의 효율을 높이기 위한 범용 Windows 업무 자동화 유틸리티입니다.
 
 ## 🛡️ 보안 검증 (VirusTotal)
 
 - **VirusTotal Scan Result:** `Clean (0 detections)` (No security vendors flagged this file as malicious)
-- **SHA-256 (`FlasHelperV102f.zip`):** `eff82318e64023d435c691d4520a23b8a569d6bdbe9be11ba67515b62e5694aa`
-- **VirusTotal Report:** https://www.virustotal.com/gui/file/eff82318e64023d435c691d4520a23b8a569d6bdbe9be11ba67515b62e5694aa
+- **SHA-256 (`FlasHelperV103.zip`):** `03d68a64d3fd5b597a3fc10c7307636b96ee7db7d8368437f7b3928643ef6dd2`
+- **VirusTotal Report:** https://www.virustotal.com/gui/file/03d68a64d3fd5b597a3fc10c7307636b96ee7db7d8368437f7b3928643ef6dd2
 - 본 소프트웨어는 전역 단축키 및 입력 자동화 기능을 포함하고 있으나, 모든 주요 백신 엔진에서 안전성을 검증받았습니다.
 
 ## 📋 필수 실행 환경
@@ -20,6 +20,7 @@
 - 필수 런타임: **.NET Desktop Runtime 10.0 (LTS)** 이상 (**x64** 버전 설치)
   - 64비트(x64) 네이티브 빌드로 배포되므로 **x64**용 .NET Desktop Runtime이 설치되어 있어야 실행됩니다.
   - 이미 PC에 `.NET 10.0 / 11.0 (x64)` Desktop Runtime 중 하나라도 설치되어 있다면 추가 설치 없이 바로 실행됩니다.
+  - 미설치 환경에서 실행하면 **.NET 런타임 다운로드 안내 창이 자동으로 표시**되며, **예**를 눌러 **x64 Desktop Runtime**을 바로 내려받아 설치할 수 있습니다.
 - 👉 다운로드: https://dotnet.microsoft.com/ko-kr/download/dotnet/10.0
 
 ## 🚀 설치 및 실행 방법
@@ -36,6 +37,9 @@
 - **화면 인식 및 검색**: 이미지·색상 검색(중앙 좌표 자동 추적 및 마우스 이동/클릭 연동), 특정 좌표 RGB 색상 일치/불일치 및 화면 영역 이미지 유사도 매칭
 - **웹·앱 실행/종료 연동**: `OPEN_URL`/`CLOSE_URL`(브라우저 지정 독립 창 지원) 및 프로그램·문서·PowerShell(`.ps1`) 실행/종료(`OPEN_FILE`/`CLOSE_FILE`)
 - **편의 기능 및 안전 장치**: 비상 정지 단축키(기본값 F7), 화면 모서리 오류 방지(4모서리 선택 가능), 미니 모드(Ctrl + 2), 클릭 투명 모드(Ctrl + 3), 스톱워치 OSD(클릭통과 시 회피 선택 가능), 검색 가능한 내장 도움말(`?`), 12가지 테마 지원
+- **유연한 화면 레이아웃 배치**: 8종 프리셋 및 직접 배치 편집기(36종 조합), 패널별 표시/숨김, 창 크기·위치 동반 저장/복원
+- **시스템 트레이 및 외부 `.json` 연동**: 트레이 빠른 제어·알림 말풍선, 탐색기 `.json` 더블클릭 실행, 폴더별 격리 및 다중 창(중복 실행) 제어
+- **실시간 상태 추적 및 프로세스명 동기화**: 실행/입력 상태 창 실시간 모니터링, 사용자 지정 프로그램명 작업 관리자 반영
 - **다국어 지원(15개 언어)**: 한국어, 영어, 일본어, 중국어 간체, 인도네시아어, 프랑스어, 중국어 번체, 독일어, 스페인어, 포르투갈어(브라질), 러시아어, 베트남어, 튀르키예어, 폴란드어, 이탈리아어
 
 ### 🖼️ 화면 예시
@@ -50,7 +54,7 @@
 
 - **Language & Advanced Settings** (언어 변경, 안전 가드 및 업데이트 확인)
 
-<img width="547" height="702" alt="Flashelper" src="https://github.com/user-attachments/assets/ea85207a-dcf5-4827-bcb2-27573524c582" />
+<img width="542" height="699" alt="FlasHelper" src="https://github.com/user-attachments/assets/2c5f57d9-0027-4455-bf98-7d3727b245a0" />
 
 ## ⚠️ 이용 안내 및 면책 조항
 
