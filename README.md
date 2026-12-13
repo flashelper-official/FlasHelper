@@ -10,8 +10,8 @@ A general-purpose Windows automation utility designed to improve productivity fo
 ## 🛡️ Security & VirusTotal Verification
 
 - **VirusTotal Scan Result:** `Clean (0 detections)` (No security vendors flagged this file as malicious)
-- **SHA-256 (`FlasHelperV103.zip`):** `1944e0d5bd4f4120f5a7d9f32ebd401952a4375688ca193a2a6b93dc69bd599b`
-- **VirusTotal Report:** https://www.virustotal.com/gui/file/1944e0d5bd4f4120f5a7d9f32ebd401952a4375688ca193a2a6b93dc69bd599b
+- **SHA-256 (`FlasHelperV103.zip`):** `df46ef25456c9771eaa223bc9f9fd0ed3bb218a3ddc8d2373df8e34553d32a92`
+- **VirusTotal Report:** https://www.virustotal.com/gui/file/df46ef25456c9771eaa223bc9f9fd0ed3bb218a3ddc8d2373df8e34553d32a92
 - This software includes global hotkey and input automation features, but its safety has been verified by all major antivirus engines.
 
 ## 📋 System Requirements
@@ -52,10 +52,9 @@ A general-purpose Windows automation utility designed to improve productivity fo
 
 <img width="853" height="698" alt="macropaneladd" src="https://github.com/user-attachments/assets/7a0f418b-3ca6-462d-92c4-94edcfe0776c" />
 
-- **Language & Advanced Settings** (Language selection, safety guards & update check)
+- **Language & Advanced Settings** (Safety guards, screen layout & multi-window options, language selection & update check)
 
 <img width="542" height="699" alt="FlasHelper" src="https://github.com/user-attachments/assets/2c5f57d9-0027-4455-bf98-7d3727b245a0" />
-
 
 ## ⚠️ Notice & Disclaimer
 
