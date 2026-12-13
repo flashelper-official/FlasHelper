@@ -10,8 +10,8 @@
 ## 🛡️ 보안 검증 (VirusTotal)
 
 - **VirusTotal Scan Result:** `Clean (0 detections)` (No security vendors flagged this file as malicious)
-- **SHA-256 (`FlasHelperV103.zip`):** `1944e0d5bd4f4120f5a7d9f32ebd401952a4375688ca193a2a6b93dc69bd599b`
-- **VirusTotal Report:** https://www.virustotal.com/gui/file/1944e0d5bd4f4120f5a7d9f32ebd401952a4375688ca193a2a6b93dc69bd599b
+- **SHA-256 (`FlasHelperV103.zip`):** `df46ef25456c9771eaa223bc9f9fd0ed3bb218a3ddc8d2373df8e34553d32a92`
+- **VirusTotal Report:** https://www.virustotal.com/gui/file/df46ef25456c9771eaa223bc9f9fd0ed3bb218a3ddc8d2373df8e34553d32a92
 - 본 소프트웨어는 전역 단축키 및 입력 자동화 기능을 포함하고 있으나, 모든 주요 백신 엔진에서 안전성을 검증받았습니다.
 
 ## 📋 필수 실행 환경
@@ -52,7 +52,7 @@
 
 <img width="853" height="698" alt="macropaneladd" src="https://github.com/user-attachments/assets/7a0f418b-3ca6-462d-92c4-94edcfe0776c" />
 
-- **Language & Advanced Settings** (언어 변경, 안전 가드 및 업데이트 확인)
+- **Language & Advanced Settings** (안전 가드, 화면 레이아웃 배치·다중 창 설정, 언어 변경 및 업데이트 확인)
 
 <img width="542" height="699" alt="FlasHelper" src="https://github.com/user-attachments/assets/2c5f57d9-0027-4455-bf98-7d3727b245a0" />
 
