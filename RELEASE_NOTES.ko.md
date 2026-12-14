@@ -1,12 +1,38 @@
-## FlasHelper v1.0.3 (1.0.3.0)
+## FlasHelper v1.0.3a (1.0.3.1)
 
 [English RELEASE_NOTES](https://github.com/flashelper-official/FlasHelper/blob/main/RELEASE_NOTES.md)
 
-- **릴리즈 페이지:** https://github.com/flashelper-official/FlasHelper/releases/tag/v1.0.3
-- **다운로드 (x64 기본):** [FlasHelperV103.zip](https://github.com/flashelper-official/FlasHelper/releases/download/v1.0.3/FlasHelperV103.zip)
-- **다운로드 (x86 보조):** [FlasHelperV103_x86.zip](https://github.com/flashelper-official/FlasHelper/releases/download/v1.0.3/FlasHelperV103_x86.zip)
+- **릴리즈 페이지:** https://github.com/flashelper-official/FlasHelper/releases/tag/v1.0.3a
+- **다운로드 (x64 기본):** [FlasHelperV103a.zip](https://github.com/flashelper-official/FlasHelper/releases/download/v1.0.3a/FlasHelperV103a.zip)
+- **다운로드 (x86 보조):** [FlasHelperV103a_x86.zip](https://github.com/flashelper-official/FlasHelper/releases/download/v1.0.3a/FlasHelperV103a_x86.zip)
 
-이번 `v1.0.3` 업데이트에서는 **시각적 3패널 창 레이아웃 직접 배치(36종 조합)**, **트레이 빠른 제어 및 외부 `.json` 매크로 연결 실행**, **실행/입력 상태창 실시간 모니터링**, **사용자 지정 프로그램명·작업 관리자 프로세스명 동기화**가 추가되었습니다.
+이번 `v1.0.3a` 업데이트에서는 **통합 슬롯(1~24) 및 가로·세로행 배치**, **타이틀바·트레이 레이아웃 프리셋 저장·불러오기·삭제**, **트레이 프로필·테마 전환, 매크로 패널 단축키 중복 검사 분리 및 `ALT` 조합 비프음 억제**를 새로 추가하고, **창 레이아웃·크기 복원 안정화**와 **WPF 레이아웃 자동 자가 검증 강화**를 함께 정리했습니다.
+
+### 🔄 주요 변경 사항 (What's New)
+
+- **통합 슬롯(1~24) · 가로행/세로행 배치 및 미니모드 2행 균등 분할**:
+  - 기존 1~6(일반) / 7~12(단독·매크로) 구분을 통합하여 **1~24 전체 슬롯**에서 모든 동작 방식(일반·`[독]`·`[매크로]`)을 자유롭게 사용할 수 있습니다.
+  - 슬롯 헤더의 `동작` 버튼 팝업에서 **슬롯 개수(1~24개)**와 **배치 방향(가로행 / 세로행)**을 설정할 수 있으며, `핫키` 열 접기/펼치기 시 셀 너비·높이 변화량에 맞춰 창 크기가 정확히 보정되고 좁은 폭에서도 핫키 글씨가 자동으로 축소되어 잘리지 않습니다.
+  - 슬롯 수가 12개를 초과하면 미니모드 인디케이터가 2행으로 균등 분할됩니다(짝수는 50:50 분할, 홀수는 윗행 +1).
+- **타이틀바(`⊞`) 및 트레이 레이아웃 프리셋 저장·불러오기·삭제**:
+  - 타이틀바 우측 `⊞` 버튼과 트레이 우클릭 메뉴(**레이아웃 프리셋**)에서 현재 창 위치·크기, 배율, 3패널 배치, 접이식 섹션 펼침 상태, 슬롯 방향·개수, 핫키 열·매크로 패널 확장 여부를 이름별 프리셋(`layout_presets.json`)으로 저장·즉시 불러오기·삭제할 수 있습니다.
+- **트레이 프로필·테마 전환, 매크로 패널 단축키 중복 검사 분리 및 `ALT` 조합 비프음 억제**:
+  - 트레이 우클릭 메뉴에 **프로필 전환**과 **테마 전환** 하위 메뉴를 추가해 트레이에서도 현재 활성 항목 확인 및 즉시 전환이 가능합니다.
+  - 매크로 패널 설정 창에 **매크로 패널 단축키 중복 검사** 옵션을 추가해, 비활성화 시 경고 팝업 없이 겹치는 매크로의 동시 실행을 허용하고 활성화 시에만 경고 및 동시 실행을 차단합니다(헬퍼 슬롯과의 충돌은 고급 설정의 `중복키 검사`와 연동).
+  - `ALT+1`·`ALT+2` 등 `ALT` 조합 단축키 전환 시 Windows 기본 시스템 비프음(`WM_SYSCHAR`/`WM_MENUCHAR`)이 울리던 문제를 수정했습니다.
+- **창 레이아웃·크기 복원 안정화**:
+  - 프리셋 전환·리셋·섹션 높이 재계산 시 주 모니터 작업영역(`WorkArea`) 이탈 방지(다중 모니터 배치 보존)
+  - `Vertical3` 레이아웃에서 메인 패널의 불필요한 작은 스크롤바 방지
+  - 상태 캐시(`_stateHeightCache`) 복원 시 사용자가 줄여둔 기준 높이가 기본 높이로 강제 확장되지 않도록 수정
+  - `Main` 단독 상태(익스팬더 전부 접힘)에서 `MinHeight`가 축소를 막지 않도록 조정하고 `Horizontal3`의 `Main` 단독 높이 계산 보완
+  - `LeftSplit` / `RightSplit`의 `Slot-tall` 축소 높이(`695px` 미만) + 익스팬더 접힘 상태에서 재실행·세로 리사이즈·`Ctrl+1`/`Ctrl+M` 혼합 토글 시 `695px`로 강제 증폭되던 문제 및 토글 순서별 높이 불일치 수정
+- **WPF 레이아웃 자동 자가 검증 강화 (`29/29 PASSED`)**:
+  - `SelfTestRunner` 29개 자동 검증 시나리오(실사용 순환, 미세 리사이즈, 재실행 후 혼합 토글, 영문 실행 `-RunEng` 및 부분 재검증 `-FailedOnly`/`-Tests`) 통과
+  - 자동 검증 실행 영상: [FlasHelper — Automated WPF Layout Self-Test Verification (YouTube)](https://www.youtube.com/watch?v=Z4VKATsPFx4)
+
+## FlasHelper v1.0.3
+
+이번 `v1.0.3` 업데이트에서는 **매크로 설정 트레이·마커·이미지 결과 연동 및 미구현 항목 정리**, **매크로 실행/입력 상태 창 개선 및 외부 `.json` 매크로 연결 실행·다중 창**, **사용자 지정 프로그램명·작업 관리자 프로세스명 동기화**, **시각적 3패널 창 레이아웃 직접 배치 및 크기 유지/복구**가 추가되었습니다.
 
 ### 🔄 주요 변경 사항 (What's New)
 
@@ -19,7 +45,7 @@
   - 고급설정창에 **외부 매크로 파일(.json) 열기 시 자동 실행** 옵션을 추가하고(기본 비활성화), 실행 폴더별 격리된 단일/다중 인스턴스 IPC(`NamedPipe`)와 매크로 JSON 검증을 통해 탐색기에서 `.json` 더블클릭 시 기존 창과 안전하게 연동되도록 구현했습니다.
   - 메인 **고급 설정** 창에 **프로그램 중복 실행 허용 (다중 창)** 옵션을 추가했습니다(기본 비활성화: 기존 실행 창 복원·활성화, 활성화 시 옆의 **중복 시 확인창 표시** 옵션에 따라 확인 팝업 또는 즉시 다중 실행 선택 가능).
 - **사용자 지정 프로그램 이름 및 작업 관리자 프로세스명 동기화**:
-  - `MacroPanelSettings.Load()`에서 `FlasHelperV...`로 시작하는 사용자 지정 이름(예: `FlasHelperV102ffeg`)이 기본 버전명으로 초기화되던 문제를 수정하고, 창 생성 직후 타이틀을 즉시 반영하도록 개선했습니다.
+  - `MacroPanelSettings.Load()`에서 `FlasHelperV...`로 시작하는 사용자 지정 이름(예: `FlasHelperV102Test`)이 기본 버전명으로 초기화되던 문제를 수정하고, 창 생성 직후 타이틀을 즉시 반영하도록 개선했습니다.
   - `ProcessAliasLauncher`가 별칭 `.exe` 복사본의 `RT_VERSION`(`FileDescription`) 리소스를 새 프로그램 이름으로 갱신하도록 변경해, Windows 작업 관리자의 **프로세스** 탭과 **세부 정보** 탭 모두에서 변경된 이름이 표시되도록 수정했습니다(`ProductName`은 기존 별칭 정리를 위해 유지).
 - **시각적 3패널 창 레이아웃 직접 배치 및 크기 유지/복구**:
   - 고급 설정에 8종 기본 프리셋과 **직접 배치 편집...** 팝업(`6`가지 분할 틀 × `3`개 패널 클릭·드래그 맞바꾸기 = `36`종 조합) 및 **기본 설정 표시 / 슬롯 표시** 토글을 추가했습니다.
