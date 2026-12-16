@@ -1,3 +1,30 @@
+## FlasHelper v1.0.3b (1.0.3.2)
+
+[한국어 RELEASE_NOTES](https://github.com/flashelper-official/FlasHelper/blob/main/RELEASE_NOTES.ko.md)
+
+- **Release Page:** https://github.com/flashelper-official/FlasHelper/releases/tag/v1.0.3b
+- **Download (x64 Default):** [FlasHelperV103b.zip](https://github.com/flashelper-official/FlasHelper/releases/download/v1.0.3b/FlasHelperV103b.zip)
+- **Download (x86 Legacy):** [FlasHelperV103b_x86.zip](https://github.com/flashelper-official/FlasHelper/releases/download/v1.0.3b/FlasHelperV103b_x86.zip)
+
+`v1.0.3b` focuses on **Macro Panel (`.mse`), Profile & Slot Sync Stability**, **Macro Editor Localization & Input State Window Recovery**, and **Browser App Mode & External Macro IPC Security Hardening**.
+
+### 🔄 What's New
+
+- **Macro Panel (`.mse`), Profile & Slot Stability Fixes**:
+  - Automatically saves unsaved `.mse` edits before preset/profile switching, loading another `.mse`, window closing, and hotkey exit, while preserving unsaved changes in shared panel mode and marking overwrites as modified.
+  - Preserves edits made right before switching profiles when switching back, and adds save-failure alerts plus full-path tooltips on the `.mse` filename box.
+  - Automatically exports in-memory steps when opening a slot's macro in the Macro Editor if its `.json` file is missing or empty, and live-syncs the slot `Action Mode` dropdown (`Play:<name>`) with `Config\macros\*.json`.
+  - Fixed `Immediate Start` special slots on preset switch so they wait for the target program even when `FlasHelper` currently has focus.
+- **Horizontal Tilt Wheel (`Wheel Left` / `Wheel Right`) Support**:
+  - Added horizontal tilt-wheel (`Wheel Left` / `Wheel Right`) mouse actions across the Macro Panel, Macro Editor, Macro Recorder, and Input State Window.
+- **Macro Editor Localization & Input State Window Recovery**:
+  - Localized `Text` step details (`Text: ...`) in the Macro Editor across non-Korean UI languages.
+  - Centered the Keyboard/Mouse Input State window on the main window, clamped it to the current monitor's work area, and recovered off-screen windows instead of closing them.
+- **Security & Diagnostics Hardening**:
+  - Hardened browser app-mode launches (Edge/Chrome/Whale) by passing arguments safely without string-interpolation injection risks.
+  - Restricted the external `.json` macro pipe to the current Windows user session in addition to the install folder.
+  - Improved internal error diagnostics across automation, condition evaluation, and window handling so unexpected failures are no longer silently ignored.
+
 ## FlasHelper v1.0.3a (1.0.3.1)
 
 [한국어 RELEASE_NOTES](https://github.com/flashelper-official/FlasHelper/blob/main/RELEASE_NOTES.ko.md)
