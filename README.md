@@ -1,17 +1,17 @@
-# FlasHelper (V103a)
+# FlasHelper (V103b)
 
 [한국어 README](https://github.com/flashelper-official/FlasHelper/blob/main/README.ko.md)
 
 - **Official Organization:** https://github.com/flashelper-official/FlasHelper/
-- **Release Archive:** [FlasHelperV103a.zip](https://github.com/flashelper-official/FlasHelper/releases/download/v1.0.3a/FlasHelperV103a.zip) · [x86 Legacy](https://github.com/flashelper-official/FlasHelper/releases/download/v1.0.3a/FlasHelperV103a_x86.zip)
+- **Release Archive:** [FlasHelperV103b.zip](https://github.com/flashelper-official/FlasHelper/releases/download/v1.0.3b/FlasHelperV103b.zip) · [x86 Legacy](https://github.com/flashelper-official/FlasHelper/releases/download/v1.0.3b/FlasHelperV103b_x86.zip)
 
 A general-purpose Windows automation utility designed to improve productivity for repetitive tasks.
 
 ## 🛡️ Security & VirusTotal Verification
 
 - **VirusTotal Scan Result:** `Clean (0 detections)` (No security vendors flagged this file as malicious)
-- **SHA-256 (`FlasHelperV103a.zip`):** `8bd415e02705ffb5160e4e0f349aee0fb53b5a2a4c24025a367be77c51ee2a01`
-- **VirusTotal Report:** https://www.virustotal.com/gui/file/8bd415e02705ffb5160e4e0f349aee0fb53b5a2a4c24025a367be77c51ee2a01
+- **SHA-256 (`FlasHelperV103b.zip`):** `7ae89bf25341e0467c464e91d45cc5d2fb907a70904a27dedbf385c009ca6021`
+- **VirusTotal Report:** https://www.virustotal.com/gui/file/7ae89bf25341e0467c464e91d45cc5d2fb907a70904a27dedbf385c009ca6021
 - This software includes global hotkey and input automation features, but its safety has been verified by all major antivirus engines.
 
 ## 📋 System Requirements
@@ -40,7 +40,8 @@ A general-purpose Windows automation utility designed to improve productivity fo
 - **Flexible Screen Layout Arrangement**: 8 layout presets and a custom layout editor (36 combinations), per-panel show/hide toggles, and unified window size, position, and layout save/restore
 - **System Tray & External `.json` Integration**: Quick tray controls and balloon notifications, double-clicking `.json` files in File Explorer to launch, per-folder isolation, and multi-window (duplicate instance) control
 - **Real-Time Status Tracking & Process Name Sync**: Real-time monitoring via Execution/Input status windows and Task Manager process name synchronization with custom program titles
-- **Multi-Language Support (15 Languages)**: Korean, English, Japanese, Simplified Chinese, Indonesian, French, Traditional Chinese, German, Spanish, Portuguese (Brazil), Russian, Vietnamese, Turkish, Polish, and Italian
+- **Multi-Language Support (15 Built-in Languages + Custom Languages)**: Korean, English, Japanese, Simplified Chinese, Indonesian, French, Traditional Chinese, German, Spanish, Portuguese (Brazil), Russian, Vietnamese, Turkish, Polish, and Italian
+  - **Adding a Custom Language**: Copy an exported language file (e.g., `Languages/en/en.json`), translate it, and save it as `Languages/{code}.json` or `Languages/{code}/{code}.json` (e.g., `Languages/th.json`) in the same folder as `FlasHelper.exe`. Set `"_lang_name"` inside the JSON to customize its name in the language dropdown. *(Note: RTL languages such as `ar`, `he`, `fa`, and `ur` are excluded.)*
 
 ### 🖼️ Screenshots
 
