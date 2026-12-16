@@ -1,3 +1,30 @@
+## FlasHelper v1.0.3b (1.0.3.2)
+
+[English RELEASE_NOTES](https://github.com/flashelper-official/FlasHelper/blob/main/RELEASE_NOTES.md)
+
+- **릴리즈 페이지:** https://github.com/flashelper-official/FlasHelper/releases/tag/v1.0.3b
+- **다운로드 (x64 기본):** [FlasHelperV103b.zip](https://github.com/flashelper-official/FlasHelper/releases/download/v1.0.3b/FlasHelperV103b.zip)
+- **다운로드 (x86 보조):** [FlasHelperV103b_x86.zip](https://github.com/flashelper-official/FlasHelper/releases/download/v1.0.3b/FlasHelperV103b_x86.zip)
+
+이번 `v1.0.3b` 업데이트는 **매크로 패널(`.mse`)·프로필·슬롯 동기화 안정화**, **매크로 편집기 다국어 표시 및 입력 상태 창 복구**, 그리고 **브라우저 앱 모드·외부 매크로 연동 보안 강화**에 중점을 두었습니다.
+
+### 🔄 주요 변경 사항 (What's New)
+
+- **매크로 패널(`.mse`) · 프로필 · 슬롯 동기화 및 안정성 개선**:
+  - 프리셋/프로필 전환, 다른 `.mse` 로드, 창 닫기 및 종료 단축키 실행 시 미저장(`.mse`) 편집 내용을 자동 보존하고, 공용 패널 모드에서도 미저장 편집이 디스크 로드로 덮어써지지 않도록 수정했습니다.
+  - 프로필 전환 전 이전 프로필 상태를 먼저 저장해 다시 돌아와도 편집 상태가 유지되도록 개선했으며, `.mse` 파일명 경로 툴팁 및 저장 실패 경고창을 추가했습니다.
+  - 슬롯에서 매크로 편집 창을 열 때 `.json` 파일이 없거나 비어 있으면 메모리의 스텝을 자동 내보내기하고, 슬롯 `동작 모드` 드롭다운(`재생:<이름>`)을 `Config\macros\*.json`과 실시간 동기화했습니다.
+  - 프리셋 전환 시 `바로시작` 특수 슬롯이 `FlasHelper` 창이 활성화된 상태에서도 대상 프로그램 활성화를 대기한 뒤 정상 실행되도록 수정했습니다.
+- **가로 틸트휠(`휠좌` / `휠우`) 마우스 입력 지원 추가**:
+  - 매크로 패널, 매크로 편집기, 매크로 녹화 및 입력 상태 창에서 마우스 가로 틸트휠(`휠좌` / `휠우`) 동작을 동일하게 추가·편집·실행할 수 있도록 지원했습니다.
+- **매크로 편집기 다국어 표시 및 입력 상태 창 위치 복구**:
+  - 매크로 편집기 `Detail` 열에서 `문자열:` 스텝이 비한국어 UI(영문 등)에서 `Text: ...`로 정상 표시되도록 개선했습니다.
+  - 키보드/마우스 입력 상태 창을 메인 창 중앙 및 현재 모니터 작업영역 내로 배치하고, 화면 밖으로 벗어난 창을 닫지 않고 복구하도록 개선했습니다.
+- **보안 및 진단 안정성 강화**:
+  - 브라우저 앱 모드 실행(Edge/Chrome/Whale) 시 URL이나 프로필 경로를 통한 인수 주입 위험을 차단하도록 인자 전달 방식을 강화했습니다.
+  - 외부 `.json` 매크로 연결 파이프를 설치 폴더뿐 아니라 현재 Windows 사용자 세션으로 제한해 다른 사용자 세션에서의 접근을 차단했습니다.
+  - 자동화 실행·조건 판정·창 제어 과정에서 발생하던 무음 오류를 진단 가능하도록 보강했습니다.
+
 ## FlasHelper v1.0.3a (1.0.3.1)
 
 [English RELEASE_NOTES](https://github.com/flashelper-official/FlasHelper/blob/main/RELEASE_NOTES.md)
