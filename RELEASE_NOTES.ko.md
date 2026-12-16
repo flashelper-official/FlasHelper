@@ -1,4 +1,4 @@
-## FlasHelper v1.0.3b (1.0.3.2)
+﻿## FlasHelper v1.0.3b (1.0.3.2)
 
 [English RELEASE_NOTES](https://github.com/flashelper-official/FlasHelper/blob/main/RELEASE_NOTES.md)
 
@@ -26,12 +26,6 @@
   - 자동화 실행·조건 판정·창 제어 과정에서 발생하던 무음 오류를 진단 가능하도록 보강했습니다.
 
 ## FlasHelper v1.0.3a (1.0.3.1)
-
-[English RELEASE_NOTES](https://github.com/flashelper-official/FlasHelper/blob/main/RELEASE_NOTES.md)
-
-- **릴리즈 페이지:** https://github.com/flashelper-official/FlasHelper/releases/tag/v1.0.3a
-- **다운로드 (x64 기본):** [FlasHelperV103a.zip](https://github.com/flashelper-official/FlasHelper/releases/download/v1.0.3a/FlasHelperV103a.zip)
-- **다운로드 (x86 보조):** [FlasHelperV103a_x86.zip](https://github.com/flashelper-official/FlasHelper/releases/download/v1.0.3a/FlasHelperV103a_x86.zip)
 
 이번 `v1.0.3a` 업데이트에서는 **통합 슬롯(1~24) 및 가로·세로행 배치**, **타이틀바·트레이 레이아웃 프리셋 저장·불러오기·삭제**, **트레이 프로필·테마 전환, 매크로 패널 단축키 중복 검사 분리 및 `ALT` 조합 비프음 억제**를 새로 추가하고, **창 레이아웃·크기 복원 안정화**와 **WPF 레이아웃 자동 자가 검증 강화**를 함께 정리했습니다.
 
