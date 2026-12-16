@@ -10,8 +10,8 @@ A general-purpose Windows automation utility designed to improve productivity fo
 ## 🛡️ Security & VirusTotal Verification
 
 - **VirusTotal Scan Result:** `Clean (0 detections)` (No security vendors flagged this file as malicious)
-- **SHA-256 (`FlasHelperV103b.zip`):** `7ae89bf25341e0467c464e91d45cc5d2fb907a70904a27dedbf385c009ca6021`
-- **VirusTotal Report:** https://www.virustotal.com/gui/file/7ae89bf25341e0467c464e91d45cc5d2fb907a70904a27dedbf385c009ca6021
+- **SHA-256 (`FlasHelperV103b.zip`):** `9cfc763ea873647257caa416226dc095406565102e098d9e33e22148d155b5a0`
+- **VirusTotal Report:** https://www.virustotal.com/gui/file/9cfc763ea873647257caa416226dc095406565102e098d9e33e22148d155b5a0
 - This software includes global hotkey and input automation features, but its safety has been verified by all major antivirus engines.
 
 ## 📋 System Requirements
