@@ -1,4 +1,4 @@
-## FlasHelper v1.0.3b (1.0.3.2)
+﻿## FlasHelper v1.0.3b (1.0.3.2)
 
 [한국어 RELEASE_NOTES](https://github.com/flashelper-official/FlasHelper/blob/main/RELEASE_NOTES.ko.md)
 
@@ -26,12 +26,6 @@
   - Improved internal error diagnostics across automation, condition evaluation, and window handling so unexpected failures are no longer silently ignored.
 
 ## FlasHelper v1.0.3a (1.0.3.1)
-
-[한국어 RELEASE_NOTES](https://github.com/flashelper-official/FlasHelper/blob/main/RELEASE_NOTES.ko.md)
-
-- **Release Page:** https://github.com/flashelper-official/FlasHelper/releases/tag/v1.0.3a
-- **Download (x64 Default):** [FlasHelperV103a.zip](https://github.com/flashelper-official/FlasHelper/releases/download/v1.0.3a/FlasHelperV103a.zip)
-- **Download (x86 Legacy):** [FlasHelperV103a_x86.zip](https://github.com/flashelper-official/FlasHelper/releases/download/v1.0.3a/FlasHelperV103a_x86.zip)
 
 `v1.0.3a` introduces **Unified Slots (1–24) with Horizontal/Vertical layouts**, **Title Bar (`⊞`) & System Tray Layout Presets (Save / Load / Delete)**, and **Tray Profile/Theme Switching, Separate Macro Panel Duplicate Hotkey Check & `ALT` Beep Fix**, along with **window layout & size-restore stabilization** and **strengthened WPF layout self-test verification**.
 
