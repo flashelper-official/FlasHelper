@@ -56,7 +56,7 @@
 
 - **Language & Advanced Settings** (안전 가드, 화면 레이아웃 배치·다중 창 설정, 언어 변경 및 업데이트 확인)
 
-<img width="542" height="699" alt="FlasHelper" src="https://github.com/user-attachments/assets/2c5f57d9-0027-4455-bf98-7d3727b245a0" />
+<img width="771" height="700" alt="advanced" src="https://github.com/user-attachments/assets/3c083188-582e-4c46-bede-fc5c2049cb4d" />
 
 ## ⚠️ 이용 안내 및 면책 조항
 
