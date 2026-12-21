@@ -1,17 +1,17 @@
-# FlasHelper (V103b)
+# FlasHelper (V103c)
 
 [한국어 README](https://github.com/flashelper-official/FlasHelper/blob/main/README.ko.md)
 
 - **Official Organization:** https://github.com/flashelper-official/FlasHelper/
-- **Release Archive:** [FlasHelperV103b.zip](https://github.com/flashelper-official/FlasHelper/releases/download/v1.0.3b/FlasHelperV103b.zip) · [x86 Legacy](https://github.com/flashelper-official/FlasHelper/releases/download/v1.0.3b/FlasHelperV103b_x86.zip)
+- **Release Archive:** [FlasHelperV103c.zip](https://github.com/flashelper-official/FlasHelper/releases/download/v1.0.3c/FlasHelperV103c.zip) · [x86 Legacy](https://github.com/flashelper-official/FlasHelper/releases/download/v1.0.3c/FlasHelperV103c_x86.zip)
 
 A general-purpose Windows automation utility designed to improve productivity for repetitive tasks.
 
 ## 🛡️ Security & VirusTotal Verification
 
 - **VirusTotal Scan Result:** `Clean (0 detections)` (No security vendors flagged this file as malicious)
-- **SHA-256 (`FlasHelperV103b.zip`):** `9cfc763ea873647257caa416226dc095406565102e098d9e33e22148d155b5a0`
-- **VirusTotal Report:** https://www.virustotal.com/gui/file/9cfc763ea873647257caa416226dc095406565102e098d9e33e22148d155b5a0
+- **SHA-256 (`FlasHelperV103c.zip`):** `fc1c47958ad5103185ffd331170cd9d9fb179f9754357b84d3dd9619ff70a136`
+- **VirusTotal Report:** https://www.virustotal.com/gui/file/fc1c47958ad5103185ffd331170cd9d9fb179f9754357b84d3dd9619ff70a136
 - This software includes global hotkey and input automation features, but its safety has been verified by all major antivirus engines.
 
 ## 📋 System Requirements
@@ -54,8 +54,7 @@ A general-purpose Windows automation utility designed to improve productivity fo
 <img width="853" height="698" alt="macropaneladd" src="https://github.com/user-attachments/assets/7a0f418b-3ca6-462d-92c4-94edcfe0776c" />
 
 - **Language & Advanced Settings** (Safety guards, screen layout & multi-window options, language selection & update check)
-
-<img width="542" height="699" alt="FlasHelper" src="https://github.com/user-attachments/assets/2c5f57d9-0027-4455-bf98-7d3727b245a0" />
+<img width="771" height="700" alt="advanced" src="https://github.com/user-attachments/assets/3c083188-582e-4c46-bede-fc5c2049cb4d" />
 
 ## ⚠️ Notice & Disclaimer
 
