@@ -1,17 +1,17 @@
 # FlasHelper (V103c)
-
 [한국어 README](https://github.com/flashelper-official/FlasHelper/blob/main/README.ko.md)
 
-- **Official Organization:** https://github.com/flashelper-official/FlasHelper/
-- **Release Archive:** [FlasHelperV103c.zip](https://github.com/flashelper-official/FlasHelper/releases/download/v1.0.3c/FlasHelperV103c.zip) · [x86 Legacy](https://github.com/flashelper-official/FlasHelper/releases/download/v1.0.3c/FlasHelperV103c_x86.zip)
+- **Release Page:** [View v1.0.3c Release](https://github.com/flashelper-official/FlasHelper/releases/tag/v1.0.3c)
+- **Download (x64 default):** [FlasHelperV103c.zip](https://github.com/flashelper-official/FlasHelper/releases/download/v1.0.3c/FlasHelperV103c.zip)
+- **Download (x86 secondary):** [FlasHelperV103c_x86.zip](https://github.com/flashelper-official/FlasHelper/releases/download/v1.0.3c/FlasHelperV103c_x86.zip)
 
-A general-purpose Windows automation utility designed to improve productivity for repetitive tasks.
+A general-purpose Windows automation utility designed to improve efficiency on repetitive tasks.
 
-## 🛡️ Security & VirusTotal Verification
+🛡️ Security Verification (VirusTotal)
 
-- **VirusTotal Scan Result:** `Clean (0 detections)` (No security vendors flagged this file as malicious)
-- **SHA-256 (`FlasHelperV103c.zip`):** `fc1c47958ad5103185ffd331170cd9d9fb179f9754357b84d3dd9619ff70a136`
-- **VirusTotal Report:** https://www.virustotal.com/gui/file/fc1c47958ad5103185ffd331170cd9d9fb179f9754357b84d3dd9619ff70a136
+- VirusTotal Scan Result: Clean (0 detections — no security vendors flagged this file as malicious)
+- SHA-256 (`FlasHelperV103c.zip`): `fc1c47958ad5103185ffd331170cd9d9fb179f9754357b84d3dd9619ff70a136`
+- **VirusTotal Report:** [View VirusTotal Report](https://www.virustotal.com/gui/file/fc1c47958ad5103185ffd331170cd9d9fb179f9754357b84d3dd9619ff70a136)
 - This software includes global hotkey and input automation features, but its safety has been verified by all major antivirus engines.
 
 ## 📋 System Requirements
