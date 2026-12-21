@@ -1,7 +1,7 @@
 # FlasHelper (V103c)
 [한국어 README](https://github.com/flashelper-official/FlasHelper/blob/main/README.ko.md)
 
-- **Release Page:** [View v1.0.3c Release](https://github.com/flashelper-official/FlasHelper/releases/tag/v1.0.3c)
+- **Release Page:** [View v1.0.3c Release](https://github.com/flashelper-official/FlasHelper/blob/main/RELEASE_NOTES.md)
 - **Download (x64 default):** [FlasHelperV103c.zip](https://github.com/flashelper-official/FlasHelper/releases/download/v1.0.3c/FlasHelperV103c.zip)
 - **Download (x86 secondary):** [FlasHelperV103c_x86.zip](https://github.com/flashelper-official/FlasHelper/releases/download/v1.0.3c/FlasHelperV103c_x86.zip)
 
