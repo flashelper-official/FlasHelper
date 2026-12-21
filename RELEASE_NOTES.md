@@ -4,7 +4,7 @@
 
 - **Release Page:** https://github.com/flashelper-official/FlasHelper/releases/tag/v1.0.3c
 - **Download (x64 Default):** [FlasHelperV103c.zip](https://github.com/flashelper-official/FlasHelper/releases/download/v1.0.3c/FlasHelperV103c.zip)
-- **Download (x86 Legacy):** [FlasHelperV103c_x86.zip](https://github.com/flashelper-official/FlasHelper/releases/download/v1.0.3c/FlasHelperV103c_x86.zip)
+- **Download (x86 Fallback):** [FlasHelperV103c_x86.zip](https://github.com/flashelper-official/FlasHelper/releases/download/v1.0.3c/FlasHelperV103c_x86.zip)
 
 `v1.0.3c` introduces a per-macro **Apply Global Random %** option, **Show Click Ring** (applied to both helper slots and macros), **Batch Macro Settings**, and the **Recording Cleanup & Pattern Combiner**, along with **window icon display and pause/resume timing fixes**.
 
