@@ -1,10 +1,32 @@
-﻿## FlasHelper v1.0.3b (1.0.3.2)
+## FlasHelper v1.0.3c (1.0.3.3)
 
 [한국어 RELEASE_NOTES](https://github.com/flashelper-official/FlasHelper/blob/main/RELEASE_NOTES.ko.md)
 
-- **Release Page:** https://github.com/flashelper-official/FlasHelper/releases/tag/v1.0.3b
-- **Download (x64 Default):** [FlasHelperV103b.zip](https://github.com/flashelper-official/FlasHelper/releases/download/v1.0.3b/FlasHelperV103b.zip)
-- **Download (x86 Legacy):** [FlasHelperV103b_x86.zip](https://github.com/flashelper-official/FlasHelper/releases/download/v1.0.3b/FlasHelperV103b_x86.zip)
+- **Release Page:** https://github.com/flashelper-official/FlasHelper/releases/tag/v1.0.3c
+- **Download (x64 Default):** [FlasHelperV103c.zip](https://github.com/flashelper-official/FlasHelper/releases/download/v1.0.3c/FlasHelperV103c.zip)
+- **Download (x86 Legacy):** [FlasHelperV103c_x86.zip](https://github.com/flashelper-official/FlasHelper/releases/download/v1.0.3c/FlasHelperV103c_x86.zip)
+
+`v1.0.3c` introduces a per-macro **Apply Global Random %** option, **Show Click Ring** (applied to both helper slots and macros), **Batch Macro Settings**, and the **Recording Cleanup & Pattern Combiner**, along with **window icon display and pause/resume timing fixes**.
+
+### 🔄 What's New
+
+- **Per-Macro Global Random % Option**:
+  - Added an **Apply Global Random %** checkbox to the macro add/edit dialog and the Macro Editor. Macros with the option on follow the main window's global random-percent setting at runtime, while macros with it off always run with their original timings.
+  - The option is stored together with each macro — in both macro set files and individual macro files — and takes effect per macro. Per-step `±N%` random delays written inside a macro keep working as before regardless of this option.
+  - Existing macros keep their previous behavior until the option is explicitly saved with them: macros run from slots apply the global random percent by default, and macros in the Macro Panel do not apply it by default.
+- **No Input Burst After Pauses**:
+  - When a macro resumes after being paused, waiting on an exclusive section, or waiting for the target window to become active, events that were delayed during the wait no longer fire all at once. The remaining time intervals are preserved, so playback continues at the original pace.
+- **Show Click Ring & Color Picker Added (Helper Slots & Macros)**:
+  - Added a **Show Click Ring** toggle with a side-by-side color picker (swatch and button) to the main **Advanced Settings** popup so you can turn it on or off and choose your preferred color anytime.
+  - When enabled, a brief transparent ring effect appears on screen whenever **helper slots** or **macros** perform a mouse click (Left/Right/Middle/X1/X2), and your chosen color is saved across restarts. The overlay is excluded from screen captures and translated across all 15 supported languages.
+- **Batch Edit for Selected Macros**:
+  - Select 2 or more macros with `Ctrl`/`Shift` and right-click **Batch Edit Selected Macros...** to update their **repeat count** and **3-state random-percent mode** (Follow Global / Custom % / Off) all at once.
+- **Recording Cleanup & Pattern Combiner**:
+  - Use the right-click **Analyze & Combine Patterns...** menu to clean up tiny mouse-movement noise, merge consecutive delays, extract repeated action patterns, and combine them into a new macro without modifying the originals.
+- **Title Bar & Dialog Window Icons**:
+  - Applied the FlasHelper icon across the main window title bar and all child dialogs.
+
+## FlasHelper v1.0.3b (1.0.3.2)
 
 `v1.0.3b` focuses on **Macro Panel (`.mse`), Profile & Slot Sync Stability**, **Macro Editor Localization & Input State Window Recovery**, and **Browser App Mode & External Macro IPC Security Hardening**.
 
