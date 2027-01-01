@@ -1,10 +1,25 @@
-## FlasHelper v1.0.3c (1.0.3.3)
+## FlasHelper v1.0.3d (1.0.3.4)
 
 [한국어 RELEASE_NOTES](https://github.com/flashelper-official/FlasHelper/blob/main/RELEASE_NOTES.ko.md)
 
-- **Release Page:** https://github.com/flashelper-official/FlasHelper/releases/tag/v1.0.3c
-- **Download (x64 Default):** [FlasHelperV103c.zip](https://github.com/flashelper-official/FlasHelper/releases/download/v1.0.3c/FlasHelperV103c.zip)
-- **Download (x86 Fallback):** [FlasHelperV103c_x86.zip](https://github.com/flashelper-official/FlasHelper/releases/download/v1.0.3c/FlasHelperV103c_x86.zip)
+- **Release Page:** https://github.com/flashelper-official/FlasHelper/releases/tag/v1.0.3d
+- **Download (x64 Default):** [FlasHelperV103d.zip](https://github.com/flashelper-official/FlasHelper/releases/download/v1.0.3d/FlasHelperV103d.zip)
+- **Download (x86 Fallback):** [FlasHelperV103d\_x86.zip](https://github.com/flashelper-official/FlasHelper/releases/download/v1.0.3d/FlasHelperV103d_x86.zip)
+
+`v1.0.3d` improves **layout preset save reliability** and **window layout and panel size save/restore stability**.
+
+### 🔄 What's New
+
+- **Reliable Layout Preset Saving & Error Reporting**:
+  - Sanitized invalid window bounds before saving a layout preset from the title bar (`⊞`) or system tray menu, and fixed the issue where a saved confirmation message appeared even when saving failed.
+  - When a save error occurs, the actual reason is now shown in the status bar and a warning dialog, and non-ASCII preset names are stored cleanly without Unicode escaping.
+- **Immediate Layout Sync & Panel Size Restore Stability**:
+  - Layout changes (preset selection, custom layout dialog, and show/hide panel toggles) now immediately persist to the window position file as well, preventing rollbacks on reload or restart.
+  - Closing or saving while a single panel is stretched in a split layout no longer overwrites your saved custom panel width.
+  - Removed duplicate saves during shutdown and streamlined startup so saved window dimensions are applied cleanly without an extra initial resize pass.
+  - Improved window scale, width, and height parsing on locales that use a comma (`,`) decimal separator, and switched macro panel settings to atomic file saves.
+
+## FlasHelper v1.0.3c (1.0.3.3)
 
 `v1.0.3c` introduces a per-macro **Apply Global Random %** option, **Show Click Ring** (applied to both helper slots and macros), **Batch Macro Settings**, and the **Recording Cleanup & Pattern Combiner**, along with **window icon display and pause/resume timing fixes**.
 
