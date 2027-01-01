@@ -1,10 +1,25 @@
-## FlasHelper v1.0.3c (1.0.3.3)
+## FlasHelper v1.0.3d (1.0.3.4)
 
 [English RELEASE_NOTES](https://github.com/flashelper-official/FlasHelper/blob/main/RELEASE_NOTES.md)
 
-- **릴리즈 페이지:** https://github.com/flashelper-official/FlasHelper/releases/tag/v1.0.3c
-- **다운로드 (x64 기본):** [FlasHelperV103c.zip](https://github.com/flashelper-official/FlasHelper/releases/download/v1.0.3c/FlasHelperV103c.zip)
-- **다운로드 (x86 보조):** [FlasHelperV103c_x86.zip](https://github.com/flashelper-official/FlasHelper/releases/download/v1.0.3c/FlasHelperV103c_x86.zip)
+- **릴리즈 페이지:** https://github.com/flashelper-official/FlasHelper/releases/tag/v1.0.3d
+- **다운로드 (x64 기본):** [FlasHelperV103d.zip](https://github.com/flashelper-official/FlasHelper/releases/download/v1.0.3d/FlasHelperV103d.zip)
+- **다운로드 (x86 보조):** [FlasHelperV103d\_x86.zip](https://github.com/flashelper-official/FlasHelper/releases/download/v1.0.3d/FlasHelperV103d_x86.zip)
+
+이번 `v1.0.3d` 업데이트는 **레이아웃 프리셋 저장 실패·누락 방지**와 **창 레이아웃·패널 크기 저장 및 복원 안정성**을 개선했습니다.
+
+### 🔄 주요 변경 사항 (What's New)
+
+- **레이아웃 프리셋 저장 신뢰성 개선 및 오류 안내 추가**:
+  - 타이틀바(`⊞`) 및 트레이 메뉴에서 레이아웃 프리셋을 저장할 때 비정상 창 좌표·크기 값으로 저장이 실패하지 않도록 보정하고, 저장 실패 시 완료 메시지가 잘못 표시되던 문제를 수정했습니다.
+  - 저장 중 오류가 발생하면 상태바와 경고 창으로 실제 원인을 바로 확인할 수 있으며, 프리셋 파일에 한글 이름이 가독성 있게 저장됩니다.
+- **레이아웃 변경 즉시 반영 및 패널 크기 복원 안정화**:
+  - 레이아웃 프리셋 변경, 직접 배치 편집, 패널 표시/숨김 전환 직후 창 위치·레이아웃 설정이 함께 저장되도록 개선해 불러오기나 재실행 시 이전 레이아웃으로 되돌아가는 문제를 해결했습니다.
+  - 분할 레이아웃에서 일부 패널을 숨겨 한 패널이 넓어진 상태로 종료·저장하더라도 원래의 사용자 패널 폭이 덮어써지지 않도록 보호했습니다.
+  - 프로그램 종료 시 중복 저장을 제거하고, 재실행 시 저장된 창 크기가 먼저 안정적으로 적용되도록 기동 순서를 정리했습니다.
+  - 쉼표(`,`)를 소수점으로 사용하는 OS 로캘 환경에서도 창 배율·너비·높이가 정상 복원되도록 보완하고, 매크로 패널 설정 파일의 저장 안정성을 높였습니다.
+
+## FlasHelper v1.0.3c (1.0.3.3)
 
 이번 `v1.0.3c` 업데이트는 **매크로별 전역 랜덤폭 적용 옵션**, **클릭 링 표시(헬퍼 슬롯·매크로 전체 적용)**, **선택한 매크로 일괄 설정**, **녹화 정리 및 패턴 조합기**를 추가하고, **창 아이콘 표시 및 타임라인 재개 안정성**을 개선했습니다.
 
