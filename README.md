@@ -1,17 +1,18 @@
-# FlasHelper (V103c)
+# FlasHelper (V103d)
+
 [한국어 README](https://github.com/flashelper-official/FlasHelper/blob/main/README.ko.md)
 
-- **Release Page:** [View v1.0.3c Release](https://github.com/flashelper-official/FlasHelper/blob/main/RELEASE_NOTES.md)
-- **Download (x64 default):** [FlasHelperV103c.zip](https://github.com/flashelper-official/FlasHelper/releases/download/v1.0.3c/FlasHelperV103c.zip)
-- **Download (x86 secondary):** [FlasHelperV103c_x86.zip](https://github.com/flashelper-official/FlasHelper/releases/download/v1.0.3c/FlasHelperV103c_x86.zip)
+- **Release Page:** [View v1.0.3d Release](https://github.com/flashelper-official/FlasHelper/blob/main/RELEASE_NOTES.md)
+- **Download (x64 default):** [FlasHelperV103d.zip](https://github.com/flashelper-official/FlasHelper/releases/download/v1.0.3d/FlasHelperV103d.zip)
+- **Download (x86 secondary):** [FlasHelperV103d_x86.zip](https://github.com/flashelper-official/FlasHelper/releases/download/v1.0.3d/FlasHelperV103d_x86.zip)
 
 A general-purpose Windows automation utility designed to improve efficiency on repetitive tasks.
 
 🛡️ Security Verification (VirusTotal)
 
 - VirusTotal Scan Result: Clean (0 detections — no security vendors flagged this file as malicious)
-- SHA-256 (`FlasHelperV103c.zip`): `fc1c47958ad5103185ffd331170cd9d9fb179f9754357b84d3dd9619ff70a136`
-- **VirusTotal Report:** [View VirusTotal Report](https://www.virustotal.com/gui/file/fc1c47958ad5103185ffd331170cd9d9fb179f9754357b84d3dd9619ff70a136)
+- SHA-256 (`FlasHelperV103d.zip`): `dece0934b8f3571df7bddb0ae0de900631188f28618bcb4c2effaf1a41e02393`
+- **VirusTotal Report:** [View VirusTotal Report](https://www.virustotal.com/gui/file/dece0934b8f3571df7bddb0ae0de900631188f28618bcb4c2effaf1a41e02393)
 - This software includes global hotkey and input automation features, but its safety has been verified by all major antivirus engines.
 
 ## 📋 System Requirements
@@ -54,6 +55,7 @@ A general-purpose Windows automation utility designed to improve efficiency on r
 <img width="853" height="698" alt="macropaneladd" src="https://github.com/user-attachments/assets/7a0f418b-3ca6-462d-92c4-94edcfe0776c" />
 
 - **Language & Advanced Settings** (Safety guards, screen layout & multi-window options, language selection & update check)
+
 <img width="771" height="700" alt="advanced" src="https://github.com/user-attachments/assets/3c083188-582e-4c46-bede-fc5c2049cb4d" />
 
 ## ⚠️ Notice & Disclaimer
